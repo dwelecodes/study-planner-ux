@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!--
+    Study Planner Prototype (Front-end only)
+    Notes:
+    - Uses dummy content to demonstrate UX flow (no backend/database).
+    - Focus is on navigation, layout, and clarity for peer/instructor review.
+  -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A student-focused study planner prototype." />
+  <title>Study Planner — UX Process</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="Study Planner Home">Study Planner</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="planner.html">Planner</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="insights.html">UX Process</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+  <main id="main" class="container" tabindex="-1">
+    
+<section class="card">
+  <h1>UX Process (Ideation → Go-To-Market)</h1>
+  <p class="lead">
+    This page summarizes the UX cycle followed for the Study Planner prototype, including research insights,
+    design decisions, and iteration highlights.
+  </p>
+
+  <div class="timeline">
+    <div class="step">
+      <h2>1. Ideation & Problem</h2>
+      <p>
+        Students manage deadlines across multiple systems (LMS, notes, screenshots). The planner aims to reduce
+        stress by keeping “what’s due” and “what to do next” in one place.
+      </p>
+    </div>
+    <div class="step">
+      <h2>2. User Research</h2>
+      <p>
+        Informal interviews with classmates surfaced recurring pain points: cluttered apps, too many features,
+        and difficulty seeing priorities quickly.
+      </p>
+      <ul class="list">
+        <li><strong>Need:</strong> fast task entry</li>
+        <li><strong>Need:</strong> weekly overview</li>
+        <li><strong>Need:</strong> clear priorities</li>
+      </ul>
+    </div>
+    <div class="step">
+      <h2>3. Define & Structure</h2>
+      <p>
+        Created a simple site map and user flow. Prioritized 3 core screens (Home, Planner, Tasks) plus this UX summary.
+      </p>
+      <details>
+        <summary>View site map (text)</summary>
+        <pre class="code">Home → Planner → Tasks
+     ↘ UX Process
+     ↘ About</pre>
+      </details>
+    </div>
+    <div class="step">
+      <h2>4. Wireframes → UI</h2>
+      <p>
+        Started low-fidelity wireframes to lock layout, then improved hierarchy, spacing, and consistency for readability.
+      </p>
+    </div>
+    <div class="step">
+      <h2>5. Testing & Iteration</h2>
+      <p>
+        Feedback focus: “Can I find what’s due fast?” and “Does it feel overwhelming?” Iterations included clearer labels,
+        fewer distractions, and adding search/filter on the task list.
+      </p>
+    </div>
+    <div class="step">
+      <h2>6. Build & Submit</h2>
+      <p>
+        Coded a front-end prototype with linked pages. Used dummy content and demo interactions to show expected behavior.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Testing Notes (example)</h2>
+  <p class="muted">You can edit these notes to match your actual testing sessions.</p>
+  <ul class="list">
+    <li><strong>Task:</strong> “Add a new assignment due Friday” → <strong>Result:</strong> users wanted a clearer “Add task” action.</li>
+    <li><strong>Task:</strong> “Find what’s due this week” → <strong>Result:</strong> weekly view was easy to scan.</li>
+    <li><strong>Change made:</strong> Added search + status filter to reduce clutter.</li>
+  </ul>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <p><strong>Study Planner</strong> — UX prototype (dummy content). <span class="muted">Built for course final submission.</span></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

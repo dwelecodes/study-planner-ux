@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!--
+    Study Planner Prototype (Front-end only)
+    Notes:
+    - Uses dummy content to demonstrate UX flow (no backend/database).
+    - Focus is on navigation, layout, and clarity for peer/instructor review.
+  -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A student-focused study planner prototype." />
+  <title>Study Planner — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="Study Planner Home">Study Planner</a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="planner.html">Planner</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="insights.html">UX Process</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+  <main id="main" class="container" tabindex="-1">
+    
+<section class="hero card">
+  <div class="hero-text">
+    <h1>Plan your week. Lower the stress.</h1>
+    <p class="lead">
+      This is a coded UX prototype of a study planner designed for college students juggling assignments,
+      deadlines, and exam prep. It focuses on clarity, quick task entry, and a simple weekly overview.
+    </p>
+    <div class="actions">
+      <a class="btn" href="planner.html">Open Weekly Planner</a>
+      <a class="btn secondary" href="tasks.html">View Tasks</a>
+    </div>
+    <p class="muted small">Tip: Try the “Add task” button on the Tasks page (demo only).</p>
+  </div>
+  <div class="hero-metrics" aria-label="Prototype highlights">
+    <div class="metric">
+      <div class="metric-num">4</div>
+      <div class="metric-label">Core screens</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num">1</div>
+      <div class="metric-label">Simple nav</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num">A11y</div>
+      <div class="metric-label">Skip link + focus</div>
+    </div>
+  </div>
+</section>
+
+<section class="grid">
+  <article class="card">
+    <h2>What problem it solves</h2>
+    <p>
+      Students often track deadlines across different places (notes app, LMS, screenshots).
+      This planner pulls the essentials into one simple view: what’s due soon, what to work on today,
+      and how the week looks at a glance.
+    </p>
+  </article>
+  <article class="card">
+    <h2>What’s included (prototype)</h2>
+    <ul class="list">
+      <li>Weekly overview layout</li>
+      <li>Task list with priority + status</li>
+      <li>UX process page showing the design cycle</li>
+      <li>Dummy content to illustrate flow</li>
+    </ul>
+  </article>
+  <article class="card">
+    <h2>What’s intentionally not coded</h2>
+    <p>
+      Per assignment guidelines, complex logic (databases, real notifications, algorithms, calendar sync)
+      is not implemented. Instead, the interface demonstrates how those features would work.
+    </p>
+  </article>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <p><strong>Study Planner</strong> — UX prototype (dummy content). <span class="muted">Built for course final submission.</span></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

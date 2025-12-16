@@ -1,0 +1,4 @@
+Submission Item 1 (Website Files):
+Attached is the compressed directory containing all coded website files for the Study Planner UX prototype.
+All pages are linked and navigable. Dummy content and demo interactions are included to illustrate user flows
+without implementing complex backend logic, in line with assignment guidelines.
